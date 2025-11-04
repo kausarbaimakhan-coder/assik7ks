@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 7 jQuery</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>Assignment 7: jQuery Selectors, Effects, and Animations</h1>
+
+  <div id="selectors">
+  <p id="byID">ID selector</p>
+  <p class="byClass">Class selector</p>
+  <span>Tag selector</span>
+  <div>
+    <button id="changeContent">Change Content/Style</button>
+  </div>
+</div>
+
+  <div id="visibility">
+    <p id="togglePara">I want go home</p>
+    <button id="hideBtn">Hide</button>
+    <button id="showBtn">Show</button>
+    <button id="toggleBtn">Toggle</button>
+  </div>
+
+  <div id="fade">
+    <img id="fadeImg" src="3rdpicture.jpg" style="display:none;width: 150px;">
+    <button id="fadeInBtn">Fade In</button>
+    <button id="fadeOutBtn">Fade Out</button>
+    <button id="fadeToggleBtn">Fade Toggle</button>
+  </div>
+
+  <div id="slide">
+    <button id="slideDownBtn">Slide Down Panel</button>
+    <button id="slideUpBtn">Slide Up Panel</button>
+    <button id="slideToggleBtn">Toggle Panel</button>
+    <div id="panel">i want good grade without answering hard questions and go home plz</div>
+  </div>
+
+  <div id="domManipulation">
+    <ul id="itemList"></ul>
+    <button id="addItem">Add Item</button>
+    <button id="removeItem">Remove Last</button>
+  </div>
+
+  <div id="modAttrs">
+    <img id="changeSrc" src="1stpicture.jpg" width="150">
+    <button id="changeSrcBtn">Change Image</button>
+    <a id="changeHref" href="https://www.threads.net/">Threads</a>
+    <button id="changeHrefBtn">Change Link</button>
+  </div>
+
+  <form id="formInteraction">
+    Name: <input type="text" id="nameInput"><br>
+    Email: <input type="email" id="emailInput"><br>
+  </form>
+  <p>Live Input: <span id="liveOutput"></span></p>
+
+  <div id="animationSquare"></div>
+  <button id="animateBtn">Animate Square</button>
+  <button id="seqAnimBtn">Sequential Animation</button>
+  <button id="combAnimBtn">Combined Animation</button>
+
+  <div class="gallery">
+    <img src="square1.png" alt="Red">
+    <img src="square2.png" alt="Green">
+    <img src="square3.png" alt="Blue">
+  </div>
+</body>
+</html>
